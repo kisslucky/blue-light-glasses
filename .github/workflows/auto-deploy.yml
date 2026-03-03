@@ -1,0 +1,26 @@
+name: Auto Deploy to Cloudflare
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=blue-light-glasses
+      
+      - name: Notify Deployment
+        run: |
+          echo "✅ 部署完成！"
+          echo "🌐 网站链接：https://black-block-6e69.1046217801.workers.dev/"
