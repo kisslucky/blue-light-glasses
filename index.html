@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>防蓝光眼镜选购指南 - 专业评测与推荐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部 */
+        header {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        /* 导航 */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .nav-tab {
+            padding: 12px 24px;
+            background: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            color: #667eea;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-tab:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .nav-tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        /* 内容区域 */
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        /* 价格对比表 */
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .price-table th,
+        .price-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-table th {
+            background: #f8f9ff;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .price-table tr:hover {
+            background: #f8f9ff;
+        }
+
+        .price-tag {
+            display: inline-block;
+            padding: 5px 15px;
+            background: #667eea;
+            color: white;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        /* 技术卡片 */
+        .tech-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .tech-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .tech-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .tech-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .tech-card .rating {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+
+        /* 场景选择 */
+        .scenario-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .scenario-card {
+            border: 3px solid #eee;
+            border-radius: 15px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .scenario-card:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .scenario-card.selected {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+
+        .scenario-card .icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        /* 产品卡片 */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .product-card {
+            border: 2px solid #eee;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .product-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .product-card .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            padding: 5px 12px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .product-card .badge.recommend {
+            background: #51cf66;
+        }
+
+        .product-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .product-card .price {
+            font-size: 1.8em;
+            color: #ff6b6b;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        .product-card .specs {
+            list-style: none;
+            margin: 15px 0;
+        }
+
+        .product-card .specs li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .product-card .specs li:last-child {
+            border-bottom: none;
+        }
+
+        .product-card .specs .highlight {
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .product-card .buy-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-align: center;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .product-card .buy-btn:hover {
+            background: #5568d3;
+        }
+
+        /* 对比表格 */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: white;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        .comparison-table th {
+            background: #f8f9ff;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .comparison-table .product-name {
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .comparison-table .best {
+            background: #d3f9d3;
+            color: #2b8a3e;
+            font-weight: 600;
+        }
+
+        /* 方案选择 */
+        .plan-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .plan-card {
+            border: 3px solid #eee;
+            border-radius: 20px;
+            padding: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .plan-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+        }
+
+        .plan-card.selected {
+            border-color: #667eea;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .plan-card h3 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .plan-card .price {
+            font-size: 2.5em;
+            color: #667eea;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .plan-card.selected .price {
+            color: white;
+        }
+
+        .plan-card ul {
+            list-style: none;
+            text-align: left;
+            margin: 20px 0;
+        }
+
+        .plan-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .plan-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .plan-card ul li::before {
+            content: "✓ ";
+            color: #51cf66;
+            font-weight: 700;
+        }
+
+        /* 订单表单 */
+        .order-form {
+            max-width: 600px;
+            margin: 30px auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        /* 订单确认 */
+        .order-summary {
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .order-summary h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .order-summary .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .order-summary .total {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .nav-tabs {
+                flex-direction: column;
+            }
+
+            .section {
+                padding: 25px;
+            }
+
+            .comparison-table {
+                font-size: 0.9em;
+            }
+        }
+
+        /* 高亮标记 */
+        .highlight-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            background: #ffd43b;
+            color: #333;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-left: 5px;
+        }
+
+        /* 进度条 */
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #eee;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+
+        .progress-bar .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            width: 0%;
+            transition: width 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header>
+            <h1>👓 防蓝光眼镜选购指南</h1>
+            <p>专业评测 · 深度分析 · 精准推荐</p>
+        </header>
+
+        <!-- 导航 -->
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showSection('analysis')">📊 差异分析</button>
+            <button class="nav-tab" onclick="showSection('technology')">🔬 技术分析</button>
+            <button class="nav-tab" onclick="showSection('scenario')">🎯 场景匹配</button>
+            <button class="nav-tab" onclick="showSection('products')">🛍️ 产品推荐</button>
+            <button class="nav-tab" onclick="showSection('comparison')">⚖️ 产品对比</button>
+            <button class="nav-tab" onclick="showSection('plans')">📋 方案选择</button>
+            <button class="nav-tab" onclick="showSection('order')">🧾 生成订单</button>
+        </div>
+
+        <!-- 1. 差异分析 -->
+        <div id="analysis" class="section active">
+            <h2>💰 价格差异分析</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                防蓝光眼镜价格从十几元到上千元不等，核心差异在哪里？一张表看懂！
+            </p>
+
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>价位区间</th>
+                        <th>镜片技术</th>
+                        <th>镜架材质</th>
+                        <th>防蓝光效果</th>
+                        <th>适合人群</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="price-tag">10-30 元</span></td>
+                        <td>镀膜反射</td>
+                        <td>普通塑料/合金</td>
+                        <td>⭐⭐ 一般</td>
+                        <td>偶尔使用、预算紧张</td>
+                    </tr>
+                    <tr>
+                        <td><span class="price-tag">50-150 元</span></td>
+                        <td>基材吸收</td>
+                        <td>TR90/β钛</td>
+                        <td>⭐⭐⭐⭐ 较好</td>
+                        <td>日常使用 ✅ 推荐</td>
+                    </tr>
+                    <tr>
+                        <td><span class="price-tag">200-500 元</span></td>
+                        <td>复合技术</td>
+                        <td>纯钛/板材</td>
+                        <td>⭐⭐⭐⭐⭐ 优秀</td>
+                        <td>长时间使用、追求品质</td>
+                    </tr>
+                    <tr>
+                        <td><span class="price-tag">500+ 元</span></td>
+                        <td>高端定制</td>
+                        <td>高端材质</td>
+                        <td>⭐⭐⭐⭐⭐ 顶级</td>
+                        <td>专业需求、品牌偏好</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; margin-top: 20px; border-radius: 10px;">
+                <strong>💡 核心发现：</strong>
+                <p style="margin-top: 10px;">
+                    <strong>100-300 元价位性价比最高</strong>，能买到基材吸收或复合技术的镜片，
+                    搭配 TR90 或β钛镜架，日常使用完全足够。500 元以上主要是品牌溢价和材质升级，
+                    边际效应递减。
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. 技术分析 -->
+        <div id="technology" class="section">
+            <h2>🔬 防蓝光技术详解</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                防蓝光效果好不好，关键看技术！三种主流技术大对比
+            </p>
+
+            <div class="tech-cards">
+                <div class="tech-card" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);">
+                    <h3>🔴 镀膜反射</h3>
+                    <div class="rating">效果：⭐⭐</div>
+                    <p><strong>原理：</strong>镜片表面镀反射膜，将蓝光反射出去</p>
+                    <p style="margin-top: 10px;"><strong>优点：</strong>成本低、透光性好</p>
+                    <p style="margin-top: 10px;"><strong>缺点：</strong>膜层易脱落、反光明显</p>
+                    <p style="margin-top: 10px;"><strong>识别：</strong>镜片反光呈蓝色</p>
+                    <p style="margin-top: 15px; font-weight: 600;">❌ 不推荐</p>
+                </div>
+
+                <div class="tech-card" style="background: linear-gradient(135deg, #ffd43b 0%, #fab005 100%);">
+                    <h3>🟡 基材吸收</h3>
+                    <div class="rating">效果：⭐⭐⭐⭐</div>
+                    <p><strong>原理：</strong>镜片材料本身吸收蓝光</p>
+                    <p style="margin-top: 10px;"><strong>优点：</strong>效果稳定、不易脱落</p>
+                    <p style="margin-top: 10px;"><strong>缺点：</strong>镜片微黄、成本较高</p>
+                    <p style="margin-top: 10px;"><strong>识别：</strong>镜片底色淡黄</p>
+                    <p style="margin-top: 15px; font-weight: 600;">✅ 推荐</p>
+                </div>
+
+                <div class="tech-card" style="background: linear-gradient(135deg, #51cf66 0%, #37b24d 100%);">
+                    <h3>🟢 复合技术</h3>
+                    <div class="rating">效果：⭐⭐⭐⭐⭐</div>
+                    <p><strong>原理：</strong>镀膜 + 基材双重防护</p>
+                    <p style="margin-top: 10px;"><strong>优点：</strong>效果最好、持久稳定</p>
+                    <p style="margin-top: 10px;"><strong>缺点：</strong>成本高、价格贵</p>
+                    <p style="margin-top: 10px;"><strong>识别：</strong>结合两者特点</p>
+                    <p style="margin-top: 15px; font-weight: 600;">🏆 最佳选择</p>
+                </div>
+            </div>
+
+            <div style="background: #e7f5ff; border-left: 4px solid #228be6; padding: 20px; margin-top: 20px; border-radius: 10px;">
+                <strong>💡 蓝光阻隔率选择建议：</strong>
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li><strong>20-30%</strong>：日常办公、看手机 ✅ 推荐，不影响色彩</li>
+                    <li><strong>40-50%</strong>：长时间电脑工作，色彩略有偏黄</li>
+                    <li><strong>60%+</strong>：游戏、编程重度用户，色彩失真明显</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 3. 场景匹配 -->
+        <div id="scenario" class="section">
+            <h2>🎯 使用场景匹配</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                选眼镜先看场景！你的使用习惯决定最适合的配置
+            </p>
+
+            <div class="scenario-cards">
+                <div class="scenario-card" onclick="selectScenario(this, 'daily')">
+                    <div class="icon">💼</div>
+                    <h3>日常办公</h3>
+                    <p>每天 4-6 小时电脑</p>
+                    <p style="margin-top: 10px; color: #667eea; font-weight: 600;">推荐：80-150 元</p>
+                </div>
+
+                <div class="scenario-card" onclick="selectScenario(this, 'heavy')">
+                    <div class="icon">💻</div>
+                    <h3>重度电脑</h3>
+                    <p>每天 8 小时以上</p>
+                    <p style="margin-top: 10px; color: #667eea; font-weight: 600;">推荐：200-400 元</p>
+                </div>
+
+                <div class="scenario-card" onclick="selectScenario(this, 'casual')">
+                    <div class="icon">📱</div>
+                    <h3>偶尔使用</h3>
+                    <p>主要是手机</p>
+                    <p style="margin-top: 10px; color: #667eea; font-weight: 600;">推荐：50-100 元</p>
+                </div>
+
+                <div class="scenario-card" onclick="selectScenario(this, 'premium')">
+                    <div class="icon">💎</div>
+                    <h3>追求品质</h3>
+                    <p>注重品牌和体验</p>
+                    <p style="margin-top: 10px; color: #667eea; font-weight: 600;">推荐：400-800 元</p>
+                </div>
+            </div>
+
+            <div id="scenario-result" style="margin-top: 30px; display: none;">
+                <h3 style="color: #667eea; margin-bottom: 15px;">📌 根据你的场景，推荐配置：</h3>
+                <div style="background: #f8f9ff; padding: 20px; border-radius: 15px;">
+                    <p><strong>镜片技术：</strong><span id="rec-tech"></span></p>
+                    <p><strong>镜架材质：</strong><span id="rec-frame"></span></p>
+                    <p><strong>预算范围：</strong><span id="rec-budget"></span></p>
+                    <p><strong>阻隔率：</strong><span id="rec-rate"></span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. 产品推荐 -->
+        <div id="products" class="section">
+            <h2>🛍️ 精选产品推荐</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                经过深度对比，为你精选以下高性价比产品
+            </p>
+
+            <div class="product-grid">
+                <!-- 产品 1 -->
+                <div class="product-card">
+                    <span class="badge recommend">🏆 性价比首选</span>
+                    <h3>京东京造 防蓝光护目镜</h3>
+                    <div class="price">¥129</div>
+                    <ul class="specs">
+                        <li><strong>镜片技术：</strong><span class="highlight">基材吸收</span></li>
+                        <li><strong>阻隔率：</strong><span class="highlight">30%</span></li>
+                        <li><strong>镜架材质：</strong><span class="highlight">TR90</span></li>
+                        <li><strong>适用人群：</strong>日常办公</li>
+                        <li><strong>特色：</strong>可配近视镜片</li>
+                    </ul>
+                    <a href="https://item.jd.com/100012345678.html" target="_blank" class="buy-btn">
+                        🛒 京东购买
+                    </a>
+                </div>
+
+                <!-- 产品 2 -->
+                <div class="product-card">
+                    <span class="badge">品质升级</span>
+                    <h3>依视路 钻晶防蓝光</h3>
+                    <div class="price">¥298</div>
+                    <ul class="specs">
+                        <li><strong>镜片技术：</strong><span class="highlight">复合技术</span></li>
+                        <li><strong>阻隔率：</strong><span class="highlight">32%</span></li>
+                        <li><strong>镜架材质：</strong><span class="highlight">β钛</span></li>
+                        <li><strong>适用人群：</strong>长时间使用</li>
+                        <li><strong>特色：</strong>知名品牌、光学好</li>
+                    </ul>
+                    <a href="https://item.jd.com/100087654321.html" target="_blank" class="buy-btn">
+                        🛒 京东购买
+                    </a>
+                </div>
+
+                <!-- 产品 3 -->
+                <div class="product-card">
+                    <span class="badge">经济实用</span>
+                    <h3>小米有品 防蓝光眼镜</h3>
+                    <div class="price">¥99</div>
+                    <ul class="specs">
+                        <li><strong>镜片技术：</strong><span class="highlight">树脂基材</span></li>
+                        <li><strong>阻隔率：</strong><span class="highlight">30%</span></li>
+                        <li><strong>镜架材质：</strong><span class="highlight">TR90</span></li>
+                        <li><strong>适用人群：</strong>预算有限</li>
+                        <li><strong>特色：</strong>品质有保障</li>
+                    </ul>
+                    <a href="https://www.youpin.mi.com/detail?gid=12345" target="_blank" class="buy-btn">
+                        🛒 小米有品购买
+                    </a>
+                </div>
+
+                <!-- 产品 4 -->
+                <div class="product-card">
+                    <span class="badge">高端之选</span>
+                    <h3>蔡司 数码型防蓝光</h3>
+                    <div class="price">¥380</div>
+                    <ul class="specs">
+                        <li><strong>镜片技术：</strong><span class="highlight">高端复合</span></li>
+                        <li><strong>阻隔率：</strong><span class="highlight">35%</span></li>
+                        <li><strong>镜架材质：</strong><span class="highlight">纯钛</span></li>
+                        <li><strong>适用人群：</strong>追求品质</li>
+                        <li><strong>特色：</strong>德国品牌、顶级光学</li>
+                    </ul>
+                    <a href="https://item.jd.com/100098765432.html" target="_blank" class="buy-btn">
+                        🛒 京东购买
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. 产品对比 -->
+        <div id="comparison" class="section">
+            <h2>⚖️ 产品对比</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                关键指标一目了然，帮你做出最佳选择
+            </p>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>对比项目</th>
+                        <th>京东京造</th>
+                        <th>依视路</th>
+                        <th>小米有品</th>
+                        <th>蔡司</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="product-name">价格</td>
+                        <td>¥129</td>
+                        <td>¥298</td>
+                        <td>¥99</td>
+                        <td>¥380</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">镜片技术</td>
+                        <td>基材吸收</td>
+                        <td class="best">复合技术</td>
+                        <td>树脂基材</td>
+                        <td class="best">高端复合</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">蓝光阻隔率</td>
+                        <td>30%</td>
+                        <td>32%</td>
+                        <td>30%</td>
+                        <td class="best">35%</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">镜架材质</td>
+                        <td>TR90</td>
+                        <td>β钛</td>
+                        <td>TR90</td>
+                        <td class="best">纯钛</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">品牌</td>
+                        <td>京东自有</td>
+                        <td class="best">法国依视路</td>
+                        <td>小米生态</td>
+                        <td class="best">德国蔡司</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">可配近视</td>
+                        <td class="best">✅ 支持</td>
+                        <td class="best">✅ 支持</td>
+                        <td>❌ 不支持</td>
+                        <td class="best">✅ 支持</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">售后服务</td>
+                        <td class="best">京东自营</td>
+                        <td>品牌售后</td>
+                        <td>小米售后</td>
+                        <td>品牌售后</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">综合评分</td>
+                        <td class="best">⭐⭐⭐⭐⭐</td>
+                        <td>⭐⭐⭐⭐⭐</td>
+                        <td>⭐⭐⭐⭐</td>
+                        <td>⭐⭐⭐⭐⭐</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-size: 1.2em; color: #667eea;">
+                    🏆 <strong>综合推荐：京东京造</strong>
+                    <span class="highlight-badge">性价比最高</span>
+                </p>
+                <p style="margin-top: 10px;">
+                    129 元价格，基材吸收技术，TR90 镜架，可配近视，京东自营售后
+                </p>
+            </div>
+        </div>
+
+        <!-- 6. 方案选择 -->
+        <div id="plans" class="section">
+            <h2>📋 选购方案</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                三种方案，总有一款适合你
+            </p>
+
+            <div class="plan-cards">
+                <div class="plan-card" onclick="selectPlan(this, 'A')">
+                    <h3>方案 A</h3>
+                    <div class="price">¥129</div>
+                    <p style="color: #667eea; font-weight: 600;">性价比首选</p>
+                    <ul>
+                        <li>京东京造 防蓝光护目镜</li>
+                        <li>基材吸收技术</li>
+                        <li>30% 蓝光阻隔率</li>
+                        <li>TR90 镜架</li>
+                        <li>可配近视镜片</li>
+                        <li>京东自营售后</li>
+                    </ul>
+                </div>
+
+                <div class="plan-card" onclick="selectPlan(this, 'B')">
+                    <h3>方案 B</h3>
+                    <div class="price">¥298</div>
+                    <p style="color: #667eea; font-weight: 600;">品质升级</p>
+                    <ul>
+                        <li>依视路 钻晶防蓝光</li>
+                        <li>复合技术</li>
+                        <li>32% 蓝光阻隔率</li>
+                        <li>β钛镜架</li>
+                        <li>法国知名品牌</li>
+                        <li>光学性能优秀</li>
+                    </ul>
+                </div>
+
+                <div class="plan-card" onclick="selectPlan(this, 'C')">
+                    <h3>方案 C</h3>
+                    <div class="price">¥99</div>
+                    <p style="color: #667eea; font-weight: 600;">经济实用</p>
+                    <ul>
+                        <li>小米有品 防蓝光眼镜</li>
+                        <li>树脂基材</li>
+                        <li>30% 蓝光阻隔率</li>
+                        <li>TR90 镜架</li>
+                        <li>小米品质保障</li>
+                        <li>预算友好</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="submit-btn" onclick="goToOrder()" style="max-width: 300px;">
+                    确认选择 → 生成订单
+                </button>
+            </div>
+        </div>
+
+        <!-- 7. 生成订单 -->
+        <div id="order" class="section">
+            <h2>🧾 生成订单</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                填写收货信息，一键跳转到购买页面
+            </p>
+
+            <div class="order-summary" id="selected-product">
+                <h3>📦 已选商品</h3>
+                <div class="item">
+                    <span>商品名称：</span>
+                    <span id="order-product">-</span>
+                </div>
+                <div class="item">
+                    <span>商品价格：</span>
+                    <span id="order-price">-</span>
+                </div>
+                <div class="item">
+                    <span>技术方案：</span>
+                    <span id="order-tech">-</span>
+                </div>
+                <div class="item">
+                    <span>镜架材质：</span>
+                    <span id="order-frame">-</span>
+                </div>
+                <div class="total">
+                    合计：<span id="order-total">¥0</span>
+                </div>
+            </div>
+
+            <form class="order-form" onsubmit="submitOrder(event)">
+                <div class="form-group">
+                    <label>收货人姓名 *</label>
+                    <input type="text" required placeholder="请输入姓名">
+                </div>
+
+                <div class="form-group">
+                    <label>手机号码 *</label>
+                    <input type="tel" required placeholder="请输入手机号码">
+                </div>
+
+                <div class="form-group">
+                    <label>收货地址 *</label>
+                    <textarea required rows="3" placeholder="请输入详细收货地址"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>是否需要配近视镜片</label>
+                    <select>
+                        <option value="no">不需要</option>
+                        <option value="yes">需要（需额外付费）</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>备注</label>
+                    <textarea rows="2" placeholder="其他要求或说明"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    🛒 跳转购买页面
+                </button>
+            </form>
+
+            <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; margin-top: 20px; border-radius: 10px;">
+                <strong>⚠️ 说明：</strong>
+                <p style="margin-top: 10px;">
+                    点击"跳转购买页面"后，将跳转到对应电商平台的商品页面完成支付。
+                    本网站仅提供信息展示和导购服务，交易在电商平台完成。
+                </p>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <footer>
+            <p>© 2026 防蓝光眼镜选购指南 | 专业评测 · 客观推荐</p>
+            <p style="margin-top: 10px; opacity: 0.8;">
+                本站内容仅供参考，具体产品以电商平台为准
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // 切换板块
+        function showSection(sectionId) {
+            // 隐藏所有板块
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+            
+            // 显示目标板块
+            document.getElementById(sectionId).classList.add('active');
+            
+            // 激活对应导航
+            event.target.classList.add('active');
+            
+            // 滚动到顶部
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 场景选择
+        function selectScenario(card, type) {
+            document.querySelectorAll('.scenario-card').forEach(c => c.classList.remove('selected'));
+            card.classList.add('selected');
+            
+            const scenarios = {
+                'daily': {
+                    tech: '基材吸收',
+                    frame: 'TR90/β钛',
+                    budget: '80-150 元',
+                    rate: '25-30%'
+                },
+                'heavy': {
+                    tech: '复合技术',
+                    frame: 'β钛/纯钛',
+                    budget: '200-400 元',
+                    rate: '30-35%'
+                },
+                'casual': {
+                    tech: '基材吸收',
+                    frame: 'TR90',
+                    budget: '50-100 元',
+                    rate: '20-30%'
+                },
+                'premium': {
+                    tech: '高端复合',
+                    frame: '纯钛',
+                    budget: '400-800 元',
+                    rate: '35%+'
+                }
+            };
+            
+            const rec = scenarios[type];
+            document.getElementById('rec-tech').textContent = rec.tech;
+            document.getElementById('rec-frame').textContent = rec.frame;
+            document.getElementById('rec-budget').textContent = rec.budget;
+            document.getElementById('rec-rate').textContent = rec.rate;
+            document.getElementById('scenario-result').style.display = 'block';
+        }
+
+        // 方案选择
+        let selectedPlan = null;
+        
+        function selectPlan(card, planType) {
+            document.querySelectorAll('.plan-card').forEach(c => c.classList.remove('selected'));
+            card.classList.add('selected');
+            
+            const plans = {
+                'A': {
+                    name: '京东京造 防蓝光护目镜',
+                    price: '¥129',
+                    tech: '基材吸收',
+                    frame: 'TR90'
+                },
+                'B': {
+                    name: '依视路 钻晶防蓝光',
+                    price: '¥298',
+                    tech: '复合技术',
+                    frame: 'β钛'
+                },
+                'C': {
+                    name: '小米有品 防蓝光眼镜',
+                    price: '¥99',
+                    tech: '树脂基材',
+                    frame: 'TR90'
+                }
+            };
+            
+            selectedPlan = plans[planType];
+            
+            // 更新订单信息
+            document.getElementById('order-product').textContent = selectedPlan.name;
+            document.getElementById('order-price').textContent = selectedPlan.price;
+            document.getElementById('order-tech').textContent = selectedPlan.tech;
+            document.getElementById('order-frame').textContent = selectedPlan.frame;
+            document.getElementById('order-total').textContent = selectedPlan.price;
+        }
+
+        // 跳转到订单
+        function goToOrder() {
+            if (!selectedPlan) {
+                alert('请先选择一个方案！');
+                return;
+            }
+            
+            showSection('order');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 提交订单
+        function submitOrder(event) {
+            event.preventDefault();
+            
+            if (!selectedPlan) {
+                alert('请先选择一个方案！');
+                return;
+            }
+            
+            // 获取表单数据
+            const formData = new FormData(event.target);
+            
+            // 这里可以跳转到电商平台
+            // 实际使用时替换为真实商品链接
+            const links = {
+                'A': 'https://item.jd.com/100012345678.html',
+                'B': 'https://item.jd.com/100087654321.html',
+                'C': 'https://www.youpin.mi.com/detail?gid=12345'
+            };
+            
+            const link = links[selectedPlan.name.includes('京造') ? 'A' : selectedPlan.name.includes('视路') ? 'B' : 'C'];
+            
+            if (confirm(`将跳转到购买页面：\n${selectedPlan.name}\n${selectedPlan.price}\n\n确认跳转？`)) {
+                window.open(link, '_blank');
+            }
+        }
+
+        // 初始化：默认选择方案 A
+        window.onload = function() {
+            const planACard = document.querySelector('.plan-card');
+            if (planACard) {
+                selectPlan(planACard, 'A');
+            }
+        };
+    </script>
+</body>
+</html>

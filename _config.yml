@@ -1,0 +1,12 @@
+# 自动部署配置
+
+[build]
+  command = "echo 'No build needed'"
+  publish = "."
+
+# 或者使用 cloudflare-pages.yml
+version: 1
+build:
+  command: echo "No build needed"
+publish:
+  directory: .
