@@ -25,6 +25,7 @@
             padding: 20px;
         }
 
+        /* 头部 */
         header {
             background: white;
             border-radius: 20px;
@@ -40,12 +41,23 @@
             margin-bottom: 10px;
         }
 
+        header p {
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        /* 搜索框 */
         .search-box {
             background: white;
             border-radius: 20px;
             padding: 40px;
             margin-bottom: 30px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .search-box h2 {
+            color: #667eea;
+            margin-bottom: 20px;
         }
 
         .search-input-group {
@@ -60,6 +72,12 @@
             border: 2px solid #eee;
             border-radius: 10px;
             font-size: 1.1em;
+            transition: border-color 0.3s;
+        }
+
+        .search-input-group input:focus {
+            outline: none;
+            border-color: #667eea;
         }
 
         .search-input-group button {
@@ -71,18 +89,35 @@
             font-size: 1.1em;
             font-weight: 600;
             cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .search-input-group button:hover {
+            transform: translateY(-2px);
+        }
+
+        .hot-searches {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
         .hot-tag {
-            display: inline-block;
             padding: 8px 16px;
             background: #f8f9ff;
             color: #667eea;
             border-radius: 20px;
-            margin: 5px;
             cursor: pointer;
+            transition: all 0.3s;
         }
 
+        .hot-tag:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        /* 内容区域 */
         .section {
             background: white;
             border-radius: 20px;
@@ -96,6 +131,32 @@
             display: block;
         }
 
+        .section h2 {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        /* 产品结果 */
+        .product-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .product-header h3 {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .product-header .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+
+        /* 产品卡片 */
         .product-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -107,6 +168,35 @@
             border: 2px solid #eee;
             border-radius: 15px;
             padding: 25px;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .product-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .product-card .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            padding: 5px 12px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .product-card .badge.recommend {
+            background: #51cf66;
+        }
+
+        .product-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #333;
         }
 
         .product-card .price {
@@ -116,7 +206,26 @@
             margin: 15px 0;
         }
 
-        .buy-btn {
+        .product-card .specs {
+            list-style: none;
+            margin: 15px 0;
+        }
+
+        .product-card .specs li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .product-card .specs li:last-child {
+            border-bottom: none;
+        }
+
+        .product-card .specs .highlight {
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .product-card .buy-btn {
             display: block;
             width: 100%;
             padding: 12px;
@@ -127,7 +236,22 @@
             font-size: 1em;
             font-weight: 600;
             cursor: pointer;
+            transition: background 0.3s;
+            text-align: center;
+            text-decoration: none;
             margin-top: 15px;
+        }
+
+        .product-card .buy-btn:hover {
+            background: #5568d3;
+        }
+
+        /* 方案选择 */
+        .plan-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
         }
 
         .plan-card {
@@ -135,7 +259,13 @@
             border-radius: 20px;
             padding: 30px;
             cursor: pointer;
+            transition: all 0.3s;
             text-align: center;
+        }
+
+        .plan-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
         }
 
         .plan-card.selected {
@@ -144,78 +274,733 @@
             color: white;
         }
 
+        .plan-card h3 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .plan-card .price {
+            font-size: 2.5em;
+            color: #667eea;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .plan-card.selected .price {
+            color: white;
+        }
+
+        .plan-card ul {
+            list-style: none;
+            text-align: left;
+            margin: 20px 0;
+        }
+
+        .plan-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .plan-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .plan-card ul li::before {
+            content: "✓ ";
+            color: #51cf66;
+            font-weight: 700;
+        }
+
+        .plan-card.selected ul li::before {
+            color: white;
+        }
+
+        /* 登录表单 */
+        .login-form {
+            max-width: 400px;
+            margin: 30px auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .qr-login {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            background: #f8f9ff;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            border: 2px solid #667eea;
+        }
+
+        /* 订单确认 */
+        .order-summary {
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .order-summary h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .order-summary .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .order-summary .total {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        /* 页脚 */
         footer {
             text-align: center;
             padding: 30px;
             color: white;
+            margin-top: 40px;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .search-input-group {
+                flex-direction: column;
+            }
+
+            .section {
+                padding: 25px;
+            }
+        }
+
+        /* 高亮标记 */
+        .highlight-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            background: #ffd43b;
+            color: #333;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-left: 5px;
+        }
+
+        /* 导航 */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .nav-tab {
+            padding: 12px 24px;
+            background: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            color: #667eea;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-tab:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .nav-tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        /* 隐藏类 */
+        .hidden {
+            display: none !important;
         }
     </style>
 </head>
 <body>
     <div class="container">
+        <!-- 头部 -->
         <header>
             <h1>🔍 智能产品选购指南</h1>
-            <p>搜索任何产品 · 自动生成评测 · 精准推荐</p>
+            <p>专业评测 · 深度分析 · 精准推荐</p>
         </header>
 
+        <!-- 搜索框 -->
         <div class="search-box">
             <h2>搜索你想了解的产品</h2>
             <div class="search-input-group">
                 <input type="text" id="productSearch" placeholder="输入产品名称，如：蓝光眼镜、沐浴露、手机..." onkeypress="if(event.keyCode===13) searchProduct()">
                 <button onclick="searchProduct()">🔍 搜索</button>
             </div>
-            <div>
+            <div class="hot-searches">
                 <span class="hot-tag" onclick="searchProduct('蓝光眼镜')">👓 蓝光眼镜</span>
                 <span class="hot-tag" onclick="searchProduct('沐浴露')">🚿 沐浴露</span>
                 <span class="hot-tag" onclick="searchProduct('手机')">📱 手机</span>
+                <span class="hot-tag" onclick="searchProduct('笔记本电脑')">💻 笔记本电脑</span>
+                <span class="hot-tag" onclick="searchProduct('耳机')">🎧 耳机</span>
             </div>
         </div>
 
-        <div id="results" class="section">
-            <h2 id="resultTitle">搜索结果</h2>
-            <div id="resultContent"></div>
+        <!-- 导航 -->
+        <div class="nav-tabs hidden" id="navTabs">
+            <button class="nav-tab active" onclick="showSection('analysis')">📊 差异分析</button>
+            <button class="nav-tab" onclick="showSection('technology')">🔬 技术分析</button>
+            <button class="nav-tab" onclick="showSection('products')">🛍️ 产品推荐</button>
+            <button class="nav-tab" onclick="showSection('plans')">📋 方案选择</button>
+            <button class="nav-tab" onclick="showSection('login')">🔐 登录购买</button>
         </div>
 
+        <!-- 1. 差异分析 -->
+        <div id="analysis" class="section">
+            <h2>💰 价格差异分析</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;" id="analysisDesc">
+                不同价位的产品有什么区别？一张表看懂！
+            </p>
+
+            <table class="price-table" id="priceTable">
+                <!-- 动态生成 -->
+            </table>
+        </div>
+
+        <!-- 2. 技术分析 -->
+        <div id="technology" class="section">
+            <h2>🔬 技术分析</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;" id="techDesc">
+                产品技术详解，帮你做出明智选择
+            </p>
+
+            <div class="tech-cards" id="techCards">
+                <!-- 动态生成 -->
+            </div>
+        </div>
+
+        <!-- 3. 产品推荐 -->
+        <div id="products" class="section">
+            <h2>🛍️ 精选产品推荐</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;" id="productsDesc">
+                经过深度对比，为你精选以下高性价比产品
+            </p>
+
+            <div class="product-grid" id="productGrid">
+                <!-- 动态生成 -->
+            </div>
+        </div>
+
+        <!-- 4. 方案选择 -->
+        <div id="plans" class="section">
+            <h2>📋 选购方案</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                三种方案，总有一款适合你
+            </p>
+
+            <div class="plan-cards" id="planCards">
+                <!-- 动态生成 -->
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="submit-btn" onclick="goToLogin()" style="max-width: 300px;">
+                    确认选择 → 登录购买
+                </button>
+            </div>
+        </div>
+
+        <!-- 5. 登录 -->
+        <div id="login" class="section">
+            <h2>🔐 登录购买</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px; text-align: center;">
+                登录后即可下单购买
+            </p>
+
+            <div class="login-form">
+                <div class="form-group">
+                    <label>手机号</label>
+                    <input type="tel" id="loginPhone" placeholder="请输入手机号">
+                </div>
+
+                <div class="form-group">
+                    <label>验证码</label>
+                    <input type="text" id="loginCode" placeholder="请输入验证码">
+                    <button style="margin-top: 10px; padding: 10px 20px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer;" onclick="sendCode()">获取验证码</button>
+                </div>
+
+                <button class="submit-btn" onclick="login()">登录</button>
+            </div>
+
+            <div class="qr-login">
+                <p>或使用扫码登录</p>
+                <div class="qr-code">
+                    <div style="text-align: center; color: #667eea;">
+                        <div style="font-size: 3em;">📱</div>
+                        <div>微信扫码登录</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. 订单确认 -->
+        <div id="order" class="section">
+            <h2>📦 订单确认</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px; text-align: center;">
+                确认订单信息并完成支付
+            </p>
+
+            <div class="order-summary" id="orderSummary">
+                <!-- 动态生成 -->
+            </div>
+
+            <div class="login-form">
+                <div class="form-group">
+                    <label>收货人姓名</label>
+                    <input type="text" id="orderName" placeholder="请输入姓名">
+                </div>
+
+                <div class="form-group">
+                    <label>手机号码</label>
+                    <input type="tel" id="orderPhone" placeholder="请输入手机号码">
+                </div>
+
+                <div class="form-group">
+                    <label>收货地址</label>
+                    <textarea id="orderAddress" rows="3" placeholder="请输入详细收货地址" style="width: 100%; padding: 12px; border: 2px solid #eee; border-radius: 10px;"></textarea>
+                </div>
+
+                <button class="submit-btn" onclick="submitOrder()">💳 立即支付</button>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
         <footer>
-            <p>© 2026 智能产品选购指南</p>
+            <p>© 2026 智能产品选购指南 | 专业评测 · 客观推荐</p>
+            <p style="margin-top: 10px; opacity: 0.8;">
+                本站内容仅供参考，具体产品以电商平台为准
+            </p>
         </footer>
     </div>
 
     <script>
-        const products = {
+        // 产品数据库
+        const productDatabase = {
             '蓝光眼镜': {
                 title: '防蓝光眼镜',
-                content: '<div class="product-grid"><div class="product-card"><h3>京东京造</h3><div class="price">¥129</div><ul><li>基材吸收技术</li><li>30% 阻隔率</li><li>TR90 镜架</li></ul><button class="buy-btn">🛒 购买</button></div><div class="product-card"><h3>依视路</h3><div class="price">¥298</div><ul><li>复合技术</li><li>32% 阻隔率</li><li>β钛镜架</li></ul><button class="buy-btn">🛒 购买</button></div></div>'
+                subtitle: '专业评测与推荐',
+                analysis: [
+                    { price: '10-30 元', tech: '镀膜反射', frame: '普通塑料', effect: '⭐⭐ 一般', crowd: '偶尔使用' },
+                    { price: '50-150 元', tech: '基材吸收', frame: 'TR90/β钛', effect: '⭐⭐⭐⭐ 较好', crowd: '日常使用 ✅' },
+                    { price: '200-500 元', tech: '复合技术', frame: '纯钛', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '长时间使用' }
+                ],
+                tech: [
+                    { name: '镀膜反射', rating: '⭐⭐', pros: '成本低', cons: '易脱落' },
+                    { name: '基材吸收', rating: '⭐⭐⭐⭐', pros: '效果稳定', cons: '镜片微黄' },
+                    { name: '复合技术', rating: '⭐⭐⭐⭐⭐', pros: '效果最好', cons: '成本高' }
+                ],
+                products: [
+                    { name: '京东京造', price: '¥129', badge: '🏆 性价比首选', specs: ['基材吸收', '30% 阻隔率', 'TR90 镜架'] },
+                    { name: '依视路', price: '¥298', badge: '品质升级', specs: ['复合技术', '32% 阻隔率', 'β钛镜架'] },
+                    { name: '小米有品', price: '¥99', badge: '经济实用', specs: ['树脂基材', '30% 阻隔率', 'TR90 镜架'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥129', desc: '性价比首选', items: ['京东京造', '基材吸收技术', 'TR90 镜架'] },
+                    { name: '方案 B', price: '¥298', desc: '品质升级', items: ['依视路', '复合技术', 'β钛镜架'] },
+                    { name: '方案 C', price: '¥99', desc: '经济实用', items: ['小米有品', '树脂基材', 'TR90 镜架'] }
+                ]
             },
             '沐浴露': {
                 title: '沐浴露',
-                content: '<div class="product-grid"><div class="product-card"><h3>多芬</h3><div class="price">¥39</div><ul><li>滋润保湿</li><li>温和配方</li><li>400ml</li></ul><button class="buy-btn">🛒 购买</button></div><div class="product-card"><h3>欧舒丹</h3><div class="price">¥180</div><ul><li>天然成分</li><li>香氛持久</li><li>250ml</li></ul><button class="buy-btn">🛒 购买</button></div></div>'
+                subtitle: '温和清洁 · 滋润保湿',
+                analysis: [
+                    { price: '10-30 元', tech: '基础清洁', frame: '普通配方', effect: '⭐⭐ 基础', crowd: '日常清洁' },
+                    { price: '50-100 元', tech: '滋润保湿', frame: '天然成分', effect: '⭐⭐⭐⭐ 良好', crowd: '日常护理 ✅' },
+                    { price: '150-300 元', tech: '香氛疗愈', frame: '进口原料', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '高端护理' }
+                ],
+                tech: [
+                    { name: '基础清洁', rating: '⭐⭐', pros: '价格便宜', cons: '可能干燥' },
+                    { name: '滋润保湿', rating: '⭐⭐⭐⭐', pros: '温和不刺激', cons: '价格中等' },
+                    { name: '香氛疗愈', rating: '⭐⭐⭐⭐⭐', pros: '留香持久', cons: '价格较高' }
+                ],
+                products: [
+                    { name: '多芬', price: '¥39', badge: '🏆 性价比首选', specs: ['滋润保湿', '温和配方', '400ml'] },
+                    { name: '欧舒丹', price: '¥180', badge: '品质升级', specs: ['天然成分', '香氛持久', '250ml'] },
+                    { name: '舒肤佳', price: '¥19', badge: '经济实用', specs: ['抗菌配方', '清爽洁净', '400ml'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥39', desc: '性价比首选', items: ['多芬', '滋润保湿', '400ml'] },
+                    { name: '方案 B', price: '¥180', desc: '品质升级', items: ['欧舒丹', '天然成分', '250ml'] },
+                    { name: '方案 C', price: '¥19', desc: '经济实用', items: ['舒肤佳', '抗菌配方', '400ml'] }
+                ]
             },
             '手机': {
                 title: '智能手机',
-                content: '<div class="product-grid"><div class="product-card"><h3>红米 K70</h3><div class="price">¥2499</div><ul><li>骁龙 8Gen2</li><li>2K 屏幕</li><li>5000mAh</li></ul><button class="buy-btn">🛒 购买</button></div><div class="product-card"><h3>iPhone 15</h3><div class="price">¥5999</div><ul><li>A16 芯片</li><li>4800 万像素</li><li>iOS 系统</li></ul><button class="buy-btn">🛒 购买</button></div></div>'
+                subtitle: '性能 · 拍照 · 续航',
+                analysis: [
+                    { price: '1000-2000 元', tech: '中端芯片', frame: 'LCD 屏幕', effect: '⭐⭐⭐ 够用', crowd: '日常使用' },
+                    { price: '3000-5000 元', tech: '旗舰芯片', frame: 'OLED 屏幕', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '主流选择 ✅' },
+                    { price: '6000+ 元', tech: '顶级芯片', frame: '高刷屏幕', effect: '⭐⭐⭐⭐⭐ 顶级', crowd: '追求极致' }
+                ],
+                tech: [
+                    { name: '中端芯片', rating: '⭐⭐⭐', pros: '性价比高', cons: '性能一般' },
+                    { name: '旗舰芯片', rating: '⭐⭐⭐⭐⭐', pros: '性能强劲', cons: '价格中等' },
+                    { name: '顶级芯片', rating: '⭐⭐⭐⭐⭐', pros: '最强性能', cons: '价格高' }
+                ],
+                products: [
+                    { name: '红米 K70', price: '¥2499', badge: '🏆 性价比首选', specs: ['骁龙 8Gen2', '2K 屏幕', '5000mAh'] },
+                    { name: 'iPhone 15', price: '¥5999', badge: '品质升级', specs: ['A16 芯片', '4800 万像素', 'iOS 系统'] },
+                    { name: '荣耀 X50', price: '¥1399', badge: '经济实用', specs: ['骁龙 6Gen1', '1.5K 屏幕', '5800mAh'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥2499', desc: '性价比首选', items: ['红米 K70', '骁龙 8Gen2', '2K 屏幕'] },
+                    { name: '方案 B', price: '¥5999', desc: '品质升级', items: ['iPhone 15', 'A16 芯片', 'iOS 系统'] },
+                    { name: '方案 C', price: '¥1399', desc: '经济实用', items: ['荣耀 X50', '骁龙 6Gen1', '5800mAh'] }
+                ]
             }
         };
 
-        function searchProduct(name) {
-            if (!name) name = document.getElementById('productSearch').value.trim();
-            if (!name) { alert('请输入产品名称'); return; }
+        // 当前选择
+        let selectedProduct = '';
+        let selectedPlan = null;
+        let isLoggedIn = false;
 
+        // 搜索产品
+        function searchProduct(productName) {
+            if (!productName) {
+                productName = document.getElementById('productSearch').value.trim();
+            }
+
+            if (!productName) {
+                alert('请输入产品名称');
+                return;
+            }
+
+            // 查找产品（模糊匹配）
             let found = null;
-            for (let key in products) {
-                if (name.includes(key)) { found = products[key]; break; }
+            let foundKey = '';
+            for (let key in productDatabase) {
+                if (productName.includes(key) || key.includes(productName)) {
+                    found = productDatabase[key];
+                    foundKey = key;
+                    break;
+                }
             }
 
             if (!found) {
-                found = {
-                    title: name,
-                    content: '<div class="product-grid"><div class="product-card"><h3>品牌 A</h3><div class="price">¥199</div><ul><li>基础配置</li><li>标准版</li></ul><button class="buy-btn">🛒 购买</button></div><div class="product-card"><h3>品牌 B</h3><div class="price">¥399</div><ul><li>升级配置</li><li>增强版</li></ul><button class="buy-btn">🛒 购买</button></div></div>'
-                };
+                // 如果没有找到，使用默认模板
+                found = generateDefaultProduct(productName);
             }
 
-            document.getElementById('resultTitle').textContent = found.title + ' - 专业评测与推荐';
-            document.getElementById('resultContent').innerHTML = found.content;
-            document.getElementById('results').classList.add('active');
+            selectedProduct = productName;
+            
+            // 显示内容
+            document.getElementById('navTabs').classList.remove('hidden');
+            
+            // 填充数据
+            fillAnalysis(found);
+            fillTechnology(found);
+            fillProducts(found);
+            fillPlans(found);
+            
+            // 显示第一个板块
+            showSection('analysis');
+            
+            // 滚动到顶部
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 生成默认产品数据
+        function generateDefaultProduct(name) {
+            return {
+                title: name,
+                subtitle: '专业评测与推荐',
+                analysis: [
+                    { price: '低价位', tech: '基础款', frame: '标准配置', effect: '⭐⭐⭐ 够用', crowd: '入门选择' },
+                    { price: '中价位', tech: '升级款', frame: '增强配置', effect: '⭐⭐⭐⭐ 良好', crowd: '主流选择 ✅' },
+                    { price: '高价位', tech: '旗舰款', frame: '顶级配置', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '追求品质' }
+                ],
+                tech: [
+                    { name: '基础款', rating: '⭐⭐⭐', pros: '价格便宜', cons: '功能简单' },
+                    { name: '升级款', rating: '⭐⭐⭐⭐', pros: '性价比高', cons: '中规中矩' },
+                    { name: '旗舰款', rating: '⭐⭐⭐⭐⭐', pros: '功能全面', cons: '价格较高' }
+                ],
+                products: [
+                    { name: '品牌 A', price: '¥199', badge: '🏆 性价比首选', specs: ['基础配置', '标准版', '质保 1 年'] },
+                    { name: '品牌 B', price: '¥399', badge: '品质升级', specs: ['升级配置', '增强版', '质保 2 年'] },
+                    { name: '品牌 C', price: '¥99', badge: '经济实用', specs: ['入门配置', '基础版', '质保 1 年'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥199', desc: '性价比首选', items: ['品牌 A', '基础配置', '标准版'] },
+                    { name: '方案 B', price: '¥399', desc: '品质升级', items: ['品牌 B', '升级配置', '增强版'] },
+                    { name: '方案 C', price: '¥99', desc: '经济实用', items: ['品牌 C', '入门配置', '基础版'] }
+                ]
+            };
+        }
+
+        // 填充差异分析
+        function fillAnalysis(data) {
+            document.getElementById('analysisDesc').textContent = `${data.title} - 不同价位有什么区别？一张表看懂！`;
+            
+            let html = `
+                <thead>
+                    <tr>
+                        <th>价位区间</th>
+                        <th>技术/配方</th>
+                        <th>配置/成分</th>
+                        <th>效果</th>
+                        <th>适合人群</th>
+                    </tr>
+                </thead>
+                <tbody>
+            `;
+            
+            data.analysis.forEach(item => {
+                html += `
+                    <tr>
+                        <td><span style="display:inline-block;padding:5px 15px;background:#667eea;color:white;border-radius:20px;font-weight:600;">${item.price}</span></td>
+                        <td>${item.tech}</td>
+                        <td>${item.frame}</td>
+                        <td>${item.effect}</td>
+                        <td>${item.crowd}</td>
+                    </tr>
+                `;
+            });
+            
+            html += '</tbody>';
+            document.getElementById('priceTable').innerHTML = html;
+        }
+
+        // 填充技术分析
+        function fillTechnology(data) {
+            document.getElementById('techDesc').textContent = `${data.title} - 技术/配方详解，帮你做出明智选择`;
+            
+            let html = '';
+            data.tech.forEach((item, index) => {
+                const colors = ['#ff6b6b', '#ffd43b', '#51cf66'];
+                html += `
+                    <div style="background:linear-gradient(135deg, ${colors[index]} 0%, ${colors[index]}dd 100%);color:white;padding:30px;border-radius:15px;transition:transform 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <h3 style="font-size:1.5em;margin-bottom:15px;">${index === 0 ? '🔴' : index === 1 ? '🟡' : '🟢'} ${item.name}</h3>
+                        <div style="font-size:1.5em;margin:10px 0;">效果：${item.rating}</div>
+                        <p><strong>优点：</strong>${item.pros}</p>
+                        <p style="margin-top:10px;"><strong>缺点：</strong>${item.cons}</p>
+                        <p style="margin-top:15px;font-weight:600;">${index === 0 ? '❌ 不推荐' : index === 1 ? '✅ 推荐' : '🏆 最佳选择'}</p>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('techCards').innerHTML = html;
+        }
+
+        // 填充产品推荐
+        function fillProducts(data) {
+            let html = '';
+            data.products.forEach(item => {
+                html += `
+                    <div class="product-card">
+                        ${item.badge ? `<span class="badge ${item.badge.includes('性价比') ? 'recommend' : ''}">${item.badge}</span>` : ''}
+                        <h3>${item.name}</h3>
+                        <div class="price">${item.price}</div>
+                        <ul class="specs">
+                            ${item.specs.map(spec => `<li><span class="highlight">${spec.split('：')[0]}</span>：${spec.split('：')[1] || spec}</li>`).join('')}
+                        </ul>
+                        <button class="buy-btn" onclick="selectProduct('${item.name}', '${item.price}')">🛒 选择此产品</button>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('productGrid').innerHTML = html;
+        }
+
+        // 填充方案选择
+        function fillPlans(data) {
+            let html = '';
+            data.plans.forEach((item, index) => {
+                html += `
+                    <div class="plan-card" onclick="selectPlan(this, '${index}')">
+                        <h3>${item.name}</h3>
+                        <div class="price">${item.price}</div>
+                        <p style="color:#667eea;font-weight:600;">${item.desc}</p>
+                        <ul>
+                            ${item.items.map(i => `<li>${i}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('planCards').innerHTML = html;
+        }
+
+        // 选择产品
+        function selectProduct(name, price) {
+            alert(`已选择：${name} - ${price}\n请继续查看方案选择`);
+            showSection('plans');
+        }
+
+        // 选择方案
+        function selectPlan(card, index) {
+            document.querySelectorAll('.plan-card').forEach(c => c.classList.remove('selected'));
+            card.classList.add('selected');
+            selectedPlan = index;
+        }
+
+        // 切换到登录
+        function goToLogin() {
+            if (selectedPlan === null) {
+                alert('请先选择一个方案');
+                return;
+            }
+            showSection('login');
+        }
+
+        // 发送验证码
+        function sendCode() {
+            const phone = document.getElementById('loginPhone').value;
+            if (!phone) {
+                alert('请输入手机号');
+                return;
+            }
+            alert('验证码已发送：123456（测试用）');
+        }
+
+        // 登录
+        function login() {
+            const phone = document.getElementById('loginPhone').value;
+            const code = document.getElementById('loginCode').value;
+            
+            if (!phone || !code) {
+                alert('请输入手机号和验证码');
+                return;
+            }
+            
+            // 模拟登录
+            isLoggedIn = true;
+            localStorage.setItem('userPhone', phone);
+            
+            alert('登录成功！');
+            
+            // 生成订单
+            generateOrder();
+            
+            // 跳转到订单页
+            showSection('order');
+        }
+
+        // 生成订单
+        function generateOrder() {
+            const product = productDatabase['蓝光眼镜'] || generateDefaultProduct(selectedProduct);
+            const plan = product.plans[selectedPlan];
+            
+            let html = `
+                <h3>订单详情</h3>
+                <div class="item">
+                    <span>商品名称：</span>
+                    <span>${product.title} - ${plan.name}</span>
+                </div>
+                <div class="item">
+                    <span>商品价格：</span>
+                    <span>${plan.price}</span>
+                </div>
+                <div class="item">
+                    <span>运费：</span>
+                    <span>免运费</span>
+                </div>
+                <div class="item">
+                    <span>收货人：</span>
+                    <span id="displayUser">${localStorage.getItem('userPhone') || '-'}</span>
+                </div>
+                <div class="total">
+                    合计：${plan.price}
+                </div>
+            `;
+            
+            document.getElementById('orderSummary').innerHTML = html;
+        }
+
+        // 提交订单
+        function submitOrder() {
+            const name = document.getElementById('orderName').value;
+            const phone = document.getElementById('orderPhone').value;
+            const address = document.getElementById('orderAddress').value;
+            
+            if (!name || !phone || !address) {
+                alert('请填写完整的收货信息');
+                return;
+            }
+            
+            alert('🎉 订单提交成功！\n\n我们会尽快为您发货，请注意查收手机短信。');
+            
+            // 重置
+            location.reload();
+        }
+
+        // 显示板块
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+            
+            document.getElementById(sectionId).classList.add('active');
+            event.target.classList.add('active');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
     </script>
 </body>
