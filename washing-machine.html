@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老人用洗衣机选购指南 - 智能产品选购</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .header h1 {
+            color: #667eea;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .recommendation-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .recommendation-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .feature-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .feature-item strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        .comparison-table th,
+        .comparison-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .comparison-table th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .comparison-table tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .product-card {
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102,126,234,0.3);
+        }
+        
+        .product-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .product-price {
+            font-size: 24px;
+            color: #ff6b6b;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .product-features {
+            list-style: none;
+            margin-bottom: 15px;
+        }
+        
+        .product-features li {
+            padding: 5px 0;
+            color: #666;
+        }
+        
+        .product-features li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .buy-button:hover {
+            transform: scale(1.05);
+        }
+        
+        .tip-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .tip-box strong {
+            color: #856404;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 24px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .comparison-table {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <div class="header">
+            <h1>👴👵 老人用洗衣机选购指南</h1>
+            <p>专为父母设计 · 简单耐用 · 操作便捷 · 性价比高</p>
+        </div>
+
+        <!-- 核心推荐 -->
+        <div class="section">
+            <h2>⭐ 核心推荐</h2>
+            <div class="recommendation-card">
+                <h3>🎯 最佳选择：波轮洗衣机（上开盖）</h3>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <strong>✅ 不用弯腰</strong>
+                        直接从上方放衣服，保护腰部
+                    </div>
+                    <div class="feature-item">
+                        <strong>✅ 操作简单</strong>
+                        旋钮式控制，一看就会
+                    </div>
+                    <div class="feature-item">
+                        <strong>✅ 价格便宜</strong>
+                        800-1500 元就很好
+                    </div>
+                    <div class="feature-item">
+                        <strong>✅ 维修方便</strong>
+                        技术成熟，售后点多
+                    </div>
+                    <div class="feature-item">
+                        <strong>✅ 中途加衣</strong>
+                        随时可以添加遗漏衣物
+                    </div>
+                    <div class="feature-item">
+                        <strong>✅ 洗净度高</strong>
+                        波轮旋转，洗得更干净
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 容量建议 -->
+        <div class="section">
+            <h2>📏 容量选择</h2>
+            <div class="tip-box">
+                <strong>💡 推荐容量：8-10kg</strong><br>
+                平时老两口两人使用完全够用，周末子女回家洗床单被套也没问题。太小了洗不了大件，太大了浪费水电。
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>家庭人数</th>
+                        <th>推荐容量</th>
+                        <th>适用场景</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1-2 人</td>
+                        <td>6-8kg</td>
+                        <td>日常衣物</td>
+                    </tr>
+                    <tr>
+                        <td>2-3 人</td>
+                        <td>8-10kg</td>
+                        <td>日常 + 床单被套 ✅ 推荐</td>
+                    </tr>
+                    <tr>
+                        <td>4 人以上</td>
+                        <td>10kg+</td>
+                        <td>大家庭、频繁清洗</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 品牌推荐 -->
+        <div class="section">
+            <h2>🏆 品牌推荐</h2>
+            
+            <!-- 海尔 -->
+            <div class="product-card">
+                <div class="product-name">1️⃣ 海尔（Haier）- 首选推荐</div>
+                <div class="product-price">参考价：¥899-1499</div>
+                <ul class="product-features">
+                    <li>国民品牌，父母认可度高</li>
+                    <li>售后服务好，网点覆盖广</li>
+                    <li>质量稳定，故障率低</li>
+                    <li>操作简单，功能实用</li>
+                    <li>推荐型号：海尔 EB80M39TH（8kg）</li>
+                </ul>
+                <a href="https://search.jd.com/Search?keyword=海尔洗衣机 波轮 8kg" class="buy-button" target="_blank">🛒 京东查看</a>
+            </div>
+
+            <!-- 小天鹅 -->
+            <div class="product-card">
+                <div class="product-name">2️⃣ 小天鹅（LittleSwan）- 专业之选</div>
+                <div class="product-price">参考价：¥799-1399</div>
+                <ul class="product-features">
+                    <li>专业做洗衣机 40 多年</li>
+                    <li>性价比高，同等价格配置更高</li>
+                    <li>洗净比高，洗得干净</li>
+                    <li>静音效果好</li>
+                    <li>推荐型号：小天鹅 TB80V23H（8kg）</li>
+                </ul>
+                <a href="https://search.jd.com/Search?keyword=小天鹅洗衣机 波轮 8kg" class="buy-button" target="_blank">🛒 京东查看</a>
+            </div>
+
+            <!-- 美的 -->
+            <div class="product-card">
+                <div class="product-name">3️⃣ 美的（Midea）- 经济实惠</div>
+                <div class="product-price">参考价：¥699-1299</div>
+                <ul class="product-features">
+                    <li>价格便宜，性价比高</li>
+                    <li>功能齐全，满足日常需求</li>
+                    <li>质量可靠，耐用</li>
+                    <li>售后服务好</li>
+                    <li>推荐型号：美的 MB80V331（8kg）</li>
+                </ul>
+                <a href="https://search.jd.com/Search?keyword=美的洗衣机 波轮 8kg" class="buy-button" target="_blank">🛒 京东查看</a>
+            </div>
+        </div>
+
+        <!-- 功能选择 -->
+        <div class="section">
+            <h2>⚙️ 功能选择建议</h2>
+            <div class="tip-box">
+                <strong>💡 核心原则：功能越简单越好</strong><br>
+                老人用不来复杂功能，实用最重要。
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>功能</th>
+                        <th>推荐度</th>
+                        <th>说明</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>一键启动</td>
+                        <td>✅ 强烈推荐</td>
+                        <td>按一个键就开始洗，最简单</td>
+                    </tr>
+                    <tr>
+                        <td>智能称重</td>
+                        <td>✅ 推荐</td>
+                        <td>自动判断水量，省水省电</td>
+                    </tr>
+                    <tr>
+                        <td>快洗模式（30 分钟）</td>
+                        <td>✅ 推荐</td>
+                        <td>夏天衣物少，快速洗净</td>
+                    </tr>
+                    <tr>
+                        <td>桶自洁</td>
+                        <td>✅ 推荐</td>
+                        <td>自动清洁内桶，卫生</td>
+                    </tr>
+                    <tr>
+                        <td>WiFi 控制</td>
+                        <td>❌ 不推荐</td>
+                        <td>老人用不上，还增加故障率</td>
+                    </tr>
+                    <tr>
+                        <td>APP 控制</td>
+                        <td>❌ 不推荐</td>
+                        <td>操作复杂，不实用</td>
+                    </tr>
+                    <tr>
+                        <td>烘干功能</td>
+                        <td>❌ 不推荐</td>
+                        <td>增加价格，老人习惯晾晒</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 避坑指南 -->
+        <div class="section">
+            <h2>⚠️ 避坑指南</h2>
+            <div class="tip-box">
+                <strong>❌ 不要买滚筒洗衣机</strong><br>
+                滚筒需要弯腰放衣服，老人腰不好；操作面板在上方，老人看不清；中途不能加衣服，不方便。
+            </div>
+            <div class="tip-box">
+                <strong>❌ 不要买太便宜的杂牌</strong><br>
+                500 元以下的杂牌洗衣机，质量没保障，售后找不到人，用两年就坏，反而浪费钱。
+            </div>
+            <div class="tip-box">
+                <strong>❌ 不要买功能太多的</strong><br>
+                花里胡哨的功能老人用不上，还容易坏，就买基础款，简单耐用最重要。
+            </div>
+        </div>
+
+        <!-- 购买渠道 -->
+        <div class="section">
+            <h2>🛒 购买渠道建议</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>渠道</th>
+                        <th>优势</th>
+                        <th>注意</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>京东自营</td>
+                        <td>送货快、售后好、正品保障</td>
+                        <td>价格稍贵，但省心</td>
+                    </tr>
+                    <tr>
+                        <td>天猫旗舰店</td>
+                        <td>品牌直营、活动多</td>
+                        <td>注意辨别真假旗舰店</td>
+                    </tr>
+                    <tr>
+                        <td>苏宁/国美</td>
+                        <td>可线下体验、送货安装一体</td>
+                        <td>价格可能略高</td>
+                    </tr>
+                    <tr>
+                        <td>拼多多</td>
+                        <td>价格便宜</td>
+                        <td>注意辨别真假，选品牌旗舰店</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="tip-box">
+                <strong>💡 推荐：京东自营</strong><br>
+                虽然可能贵几十块，但送货上门、包安装、售后好，老人省心。
+            </div>
+        </div>
+
+        <!-- 最终推荐 -->
+        <div class="section">
+            <h2>🏆 最终推荐方案</h2>
+            <div class="recommendation-card">
+                <h3>方案 A：性价比之选（推荐）</h3>
+                <p><strong>型号</strong>：海尔 EB80M39TH（8kg 波轮）</p>
+                <p><strong>价格</strong>：约¥999</p>
+                <p><strong>理由</strong>：海尔品牌、8kg 容量、一键启动、智能称重、桶自洁、售后好</p>
+                <br>
+                <a href="https://search.jd.com/Search?keyword=海尔 EB80M39TH" class="buy-button" target="_blank">🛒 京东查看</a>
+            </div>
+            <div class="recommendation-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <h3>方案 B：经济实惠之选</h3>
+                <p><strong>型号</strong>：小天鹅 TB80V23H（8kg 波轮）</p>
+                <p><strong>价格</strong>：约¥899</p>
+                <p><strong>理由</strong>：专业品牌、8kg 容量、洗净比高、静音、性价比高</p>
+                <br>
+                <a href="https://search.jd.com/Search?keyword=小天鹅 TB80V23H" class="buy-button" target="_blank">🛒 京东查看</a>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <div style="text-align: center; color: white; margin-top: 30px; opacity: 0.8;">
+            <p>© 2026 智能产品选购指南 | 专业评测 · 客观推荐</p>
+            <p>最后更新：2026-03-06</p>
+        </div>
+    </div>
+</body>
+</html>

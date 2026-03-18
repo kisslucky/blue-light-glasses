@@ -643,7 +643,56 @@
 
     <script>
         // 产品数据库
+        // 最后更新：2026-03-04 21:04 (自动更新)
         const productDatabase = {
+            '睡眠贴': {
+                title: '睡眠贴',
+                subtitle: '帮助睡眠 · 天然成分',
+                analysis: [
+                    { price: '30-50 元', tech: '基础配方', frame: '普通材质', effect: '⭐⭐⭐ 基础', crowd: '偶尔失眠' },
+                    { price: '80-150 元', tech: '天然精油', frame: '透气材质', effect: '⭐⭐⭐⭐ 良好', crowd: '经常失眠 ✅' },
+                    { price: '200-300 元', tech: '复合配方', frame: '医用材质', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '严重失眠' }
+                ],
+                tech: [
+                    { name: '基础配方', rating: '⭐⭐⭐', pros: '价格便宜', cons: '效果一般' },
+                    { name: '天然精油', rating: '⭐⭐⭐⭐', pros: '温和安全', cons: '价格中等' },
+                    { name: '复合配方', rating: '⭐⭐⭐⭐⭐', pros: '效果显著', cons: '价格较高' }
+                ],
+                products: [
+                    { name: '同仁堂', price: '¥89', badge: '🏆 性价比首选', specs: ['天然精油', '透气材质', '30 贴'] },
+                    { name: '白云山', price: '¥158', badge: '品质升级', specs: ['复合配方', '医用材质', '60 贴'] },
+                    { name: '京东京造', price: '¥39', badge: '经济实用', specs: ['基础配方', '普通材质', '20 贴'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥89', desc: '性价比首选', items: ['同仁堂', '天然精油', '30 贴'] },
+                    { name: '方案 B', price: '¥158', desc: '品质升级', items: ['白云山', '复合配方', '60 贴'] },
+                    { name: '方案 C', price: '¥39', desc: '经济实用', items: ['京东京造', '基础配方', '20 贴'] }
+                ]
+            },
+            '口呼吸矫正贴': {
+                title: '口呼吸矫正贴',
+                subtitle: '贴嘴巴的 · 改善呼吸',
+                analysis: [
+                    { price: '20-40 元', tech: '基础粘胶', frame: '普通材质', effect: '⭐⭐⭐ 基础', crowd: '轻度矫正' },
+                    { price: '60-100 元', tech: '医用粘胶', frame: '透气材质', effect: '⭐⭐⭐⭐ 良好', crowd: '日常矫正 ✅' },
+                    { price: '150-200 元', tech: '专利设计', frame: '亲肤材质', effect: '⭐⭐⭐⭐⭐ 优秀', crowd: '严重矫正' }
+                ],
+                tech: [
+                    { name: '基础粘胶', rating: '⭐⭐⭐', pros: '价格便宜', cons: '粘性一般' },
+                    { name: '医用粘胶', rating: '⭐⭐⭐⭐', pros: '安全透气', cons: '价格中等' },
+                    { name: '专利设计', rating: '⭐⭐⭐⭐⭐', pros: '舒适有效', cons: '价格较高' }
+                ],
+                products: [
+                    { name: '3M', price: '¥68', badge: '🏆 性价比首选', specs: ['医用粘胶', '透气材质', '60 贴'] },
+                    { name: '振德', price: '¥128', badge: '品质升级', specs: ['专利设计', '亲肤材质', '100 贴'] },
+                    { name: '稳健', price: '¥35', badge: '经济实用', specs: ['基础粘胶', '普通材质', '30 贴'] }
+                ],
+                plans: [
+                    { name: '方案 A', price: '¥68', desc: '性价比首选', items: ['3M', '医用粘胶', '60 贴'] },
+                    { name: '方案 B', price: '¥128', desc: '品质升级', items: ['振德', '专利设计', '100 贴'] },
+                    { name: '方案 C', price: '¥35', desc: '经济实用', items: ['稳健', '基础粘胶', '30 贴'] }
+                ]
+            },
             '蓝光眼镜': {
                 title: '防蓝光眼镜',
                 subtitle: '专业评测与推荐',
